@@ -26,3 +26,20 @@ OUSIF 只处理订单引用、运输段、交接和审计所需数据；订单�
 - 无人车真实接入需登记厂商接口、固件、回执、旧租约拒绝、本地停止和现场验证。
 
 许可：Apache-2.0。GitHub：[OUSIF-ose](https://github.com/OUSIF-ose)；Gitee：[ousif](https://gitee.com/ousif)。
+
+<!-- OUSIF-ENGLISH-SECTION -->
+## English
+
+> English companion for international contributors. The Chinese text above is the working source of truth; this section is maintained in sync with it.
+
+**Scope:** Low-speed unmanned ground systems and delivery workflow interface baseline; includes a northbound OUSIF delivery workflow demo, not a Meituan private API client or a vehicle driver.
+
+**What it does:** `src/meituan-delivery.js` defines order references, transport segment state, handoff and exception boundaries; `schemas/delivery-workflow.schema.json` provides the machine-readable `ousif.delivery.v1` interface; `fixtures/handoff.json` shows a PREPARE-stage handoff.
+**Quick start:** `npm test` (3 passing tests). `vendor_message=null` and `live_valid=false` are intentional: no publicly verifiable device control/dispatch API documentation was found, so no vendor fields or compatibility claims are invented.
+**Boundaries:** OUSIF covers only order references, transport segments, handoff and audit data. Payments, statutory approvals and real vehicle control remain with their responsible systems. T/SSCIA 001-2023 bridging and VDA 5050 alignment require explicit versions and correction of legacy field/topic/idempotency issues.
+
+**Contributing:** Issues and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/OUSIF-ose/.github/blob/main/CONTRIBUTING.md) and [ousif-docs/COMMUNITY.md](https://github.com/OUSIF-ose/ousif-docs/blob/main/COMMUNITY.md). Please label evidence as *implemented*, *simulated*, *pending integration* or *planned*; never present plans or simulations as certified results.
+
+**License:** Apache-2.0.
+
+**Mirrors:** [GitHub OUSIF-ose](https://github.com/OUSIF-ose) (international primary) | [Gitee ousif](https://gitee.com/ousif) (China mirror).
