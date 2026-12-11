@@ -1,5 +1,7 @@
 # OUSIF UGV & Delivery Workflow Adapter
 
+> **已迁移**：本仓库已连同完整提交历史并入 [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core) 的 [`adapters/delivery-workflow`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/adapters/delivery-workflow) 目录，后续开发、Issue 和 PR 都在那里进行。本仓库不再更新，以下内容仅供追溯。
+
 > 低速无人系统与物流配送场景的接口基线。本版本新增“美团物流场景”的 OUSIF 北向工作流演示，不是美团私有 API 客户端，也不是具体无人车驱动。
 
 ## 当前交付
@@ -29,6 +31,8 @@ OUSIF 只处理订单引用、运输段、交接和审计所需数据；订单�
 
 <!-- OUSIF-ENGLISH-SECTION -->
 ## English
+
+> **Moved:** this repository has been merged, with its full commit history, into [`adapters/delivery-workflow`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/adapters/delivery-workflow) of [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core). Development, issues and pull requests continue there. This repository is no longer updated; the content below is kept for reference only.
 
 > English companion for international contributors. The Chinese text above is the working source of truth; this section is maintained in sync with it.
 
